@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { -webkit-tap-highlight-color: transparent; }
+
+body { font-family: 'DM Sans', sans-serif; background: #E8E6DF; }
+
+.font-mono { font-family: 'DM Mono', monospace; }
+
+/* Smooth screen transitions */
+.screen-enter { animation: fadeIn 0.15s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Overlay slide up */
+.overlay-enter { animation: slideUp 0.28s cubic-bezier(0.32,0.72,0,1); }
+@keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+/* Scrollbar hide */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Toggle switch */
+.toggle-switch { transition: background-color 0.2s; }
+.toggle-knob { transition: transform 0.2s; }
+
+/* Active press */
+.pressable:active { transform: scale(0.97); }
+
+/* Ring charts */
+.ring-circle { transition: stroke-dashoffset 0.8s ease; }
